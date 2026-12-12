@@ -7,7 +7,6 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     
-    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -15,7 +14,6 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 
     <div id="splash-screen" class="splash">
         <div class="splash-glow-bg"></div>
@@ -28,12 +26,11 @@
                 <span>Enter Portfolio</span> <i class="fa-solid fa-arrow-right-long arrow"></i>
             </button>
 
-            
             <div class="splash-socials">
                 <a href="https://www.facebook.com/mortreddx" target="_blank" class="social-chip">
                     <i class="fa-brands fa-facebook-f"></i> <span>Facebook</span> <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
                 </a>
-                <a href="https://www.instagram.com/toperpitlrddx " target="_blank" class="social-chip">
+                <a href="https://www.instagram.com/toperpitlrddx" target="_blank" class="social-chip">
                     <i class="fa-brands fa-instagram"></i> <span>Instagram</span> <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
                 </a>
                 <a href="https://github.com/christopherlazaro036-droid" target="_blank" class="social-chip">
@@ -43,10 +40,12 @@
         </div>
     </div>
 
-
     <header id="main-header">
         <div class="logo">My<span>Portfolio</span></div>
-        <nav>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav id="navbar">
             <ul>
                 <li><a href="#home" class="nav-link">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
@@ -61,11 +60,10 @@
 
     <section id="home" class="hero">
         <div class="hero-content">
-            <div class="hero-tag"><i class="fa-solid fa-code"></i> Backend Developer</div>
-            <h3 class="hero-greeting">Hi, My name is</h3>
+            <div class="hero-tag"><i class="fa-solid fa-code"></i> Frontend Web Designing</div>
+            <h3 class="hero-greeting">Hi, my name is</h3>
             <h1 class="hero-name">John Christopher C. <span>Lazaro</span></h1>
-            <p class="hero-bio">BSIT student focused on PHP/MySQL backend logic, database design, and reliable web apps.
-</p>
+            <p class="hero-bio">BSIT student focused on Web Design (HTML/CSS/PHP/MySQL), database design, and reliable web apps.</p>
             <div class="hero-btns">
                 <a href="#projects" class="btn primary-btn">
                     View Projects <i class="fa-solid fa-arrow-right-long arrow"></i>
@@ -87,7 +85,6 @@
             </div>
         </div>
     </section>
-
 
     <section id="profile" class="section bg-light">
         <div class="section-header">
@@ -114,7 +111,6 @@
         </div>
     </section>
 
-    
     <section id="skills" class="section">
         <div class="section-header">
             <span class="sub-title">MY EXPERTISE & TOOLS</span>
@@ -139,7 +135,6 @@
             </div>
         </div>
 
-        
         <div class="tech-stack-container modern-card">
             <h3>Technologies & Tools I Use</h3>
             <div class="tech-chips-grid">
@@ -163,7 +158,6 @@
         </div>
         
         <div class="timeline-container">
-            
             <div class="timeline-card modern-card">
                 <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
                 <div class="timeline-content">
@@ -174,7 +168,6 @@
                 </div>
             </div>
 
-            
             <div class="timeline-card modern-card">
                 <div class="timeline-icon"><i class="fa-solid fa-building-columns"></i></div>
                 <div class="timeline-content">
@@ -197,69 +190,66 @@
         </div>
     </section>
 
-    
-<section id="projects" class="section">
-    <div class="section-header">
-        <span class="sub-title">PORTFOLIO WORK</span>
-        <h2 class="section-title">Featured <span>Projects</span></h2>
-    </div>
-    <div class="projects-grid">
-        
-        <div class="project-card modern-card">
-            <div class="project-info">
-                <div class="project-badge"><i class="fa-solid fa-plane-departure"></i> Featured</div>
-                <h3>Aero Travel Hub</h3>
-                <p>A travel booking management system featuring user login, destination browsing, and reservation dashboards built with PHP and MySQL.
-                    if you try you can type a login form username:test@gmail.com password:12345 or you can create a new account.
-                </p>
-            </div>
-            <div class="project-footer-content" style="margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-                <div class="tags">
-                    <span>PHP</span>
-                    <span>MySQL</span>
-                    <span>XAMPP</span>
-                    <span>JavaScript</span>
+    <section id="projects" class="section">
+        <div class="section-header">
+            <span class="sub-title">PORTFOLIO WORK</span>
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card modern-card">
+                <div class="project-info">
+                    <div class="project-badge"><i class="fa-solid fa-plane-departure"></i> Featured</div>
+                    <h3>Aero Travel Hub</h3>
+                    <p>A travel booking management system featuring user login, destination browsing, and reservation dashboards built with PHP and MySQL. Demo login: <strong>test@gmail.com</strong> / <strong>12345</strong> (or register a new account).</p>
+                    <p class="project-context">Personal Project • Web Systems & Database Design</p>
                 </div>
-                
-                <a href="https://aerobookingmanagement.infy.click" target="_blank" class="btn primary-btn" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
-                    Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-            </div>
-        </div>
-
-        
-        <div class="project-card modern-card">
-            <div class="project-info">
-                <div class="project-badge"><i class="fa-solid fa-spray-can-sparkles"></i> E-Commerce</div>
-                <h3>Perfume Landing Page</h3>
-                <p>An elegant e-commerce product landing page designed with modern CSS glassmorphism and responsive UI layouts</p>
-            </div>
-            <div class="tags">
-                <span>HTML5</span>
-                <span>CSS3</span>
-            </div>
-        </div>
-
-        
-        <div class="project-card modern-card">
-            <div class="project-info">
-                <div class="project-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Anime Showcase</div>
-                <h3>Anime Action Figure Landing Page</h3>
-                <p>A responsive product landing page built with modern CSS and layout techniques to display anime action figure collections</p>
-            </div>
-            <div class="project-footer-content" style="margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-                <div class="tags">
-                    <span>HTML5</span>
-                    <span>CSS3</span>
+                <div class="project-footer-content" style="margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                    <div class="tags">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>XAMPP</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="https://aerobookingmanagement.infy.click" target="_blank" class="btn primary-btn" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                        Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
                 </div>
-                <a href="https://topherlazaro.github.io/tac-animefigures.index.html" target="_blank" class="btn primary-btn" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
-                    Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
+            </div>
+
+            <div class="project-card modern-card">
+                <div class="project-info">
+                    <div class="project-badge"><i class="fa-solid fa-spray-can-sparkles"></i> E-Commerce</div>
+                    <h3>Perfume Landing Page</h3>
+                    <p>An elegant e-commerce product landing page designed with modern CSS glassmorphism and responsive UI layouts</p>
+                    <p class="project-context">UI/UX Practice • Frontend Web Design</p>
+                </div>
+                <div class="project-footer-content" style="margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                    <div class="tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card modern-card">
+                <div class="project-info">
+                    <div class="project-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Anime Showcase</div>
+                    <h3>Anime Action Figure Landing Page</h3>
+                    <p>A responsive product landing page built with modern CSS and layout techniques to display anime action figure collections</p>
+                    <p class="project-context">2nd Year College Project • Web Design</p>
+                </div>
+                <div class="project-footer-content" style="margin-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+                    <div class="tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                    </div>
+                    <a href="https://topherlazaro.github.io/tac-animefigures/index.html" target="_blank" class="btn primary-btn" style="padding: 0.5rem 1rem; font-size: 0.85rem;">
+                        Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
             </div>
         </div>
-    </div>
-</section>
-
+    </section>
 
     <section id="contact" class="section bg-light">
         <div class="section-header">
@@ -283,11 +273,9 @@
         </div>
     </section>
 
-
     <footer>
         <p>&copy; 2026 John Christopher C. Lazaro. All Rights Reserved.</p>
     </footer>
-
 
     <script>
         const enterBtn = document.getElementById('enter-btn');
@@ -295,6 +283,25 @@
 
         enterBtn.addEventListener('click', () => {
             splashScreen.classList.add('hide-splash');
+        });
+        const menuToggle = document.getElementById('menu-toggle');
+        const navbar = document.getElementById('navbar');
+        const menuIcon = menuToggle.querySelector('i');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        menuToggle.addEventListener('click', () => {
+            navbar.classList.toggle('active');
+            if (navbar.classList.contains('active')) {
+                menuIcon.classList.replace('fa-bars', 'fa-xmark');
+            } else {
+                menuIcon.classList.replace('fa-xmark', 'fa-bars');
+            }
+        });
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navbar.classList.remove('active');
+                menuIcon.classList.replace('fa-xmark', 'fa-bars');
+            });
         });
     </script>
 </body>
